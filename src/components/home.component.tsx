@@ -1,6 +1,7 @@
-import { Typography, Box } from '@mui/material';
 
-import { YELLOW, BLACK } from '../constants/theme.const';
+import { Box, Typography } from '@mui/material';
+
+import { BLUE, BLACK } from '../constants/theme.const';
 
 import FacebookIcon from '@mui/icons-material/Facebook';
 import LinkedInIcon from '@mui/icons-material/LinkedIn';
@@ -8,38 +9,148 @@ import InstagramIcon from '@mui/icons-material/Instagram';
 import GitHubIcon from '@mui/icons-material/GitHub';
 
 export const HomeComponent = (): JSX.Element => {
+    const socialLinks = [
+        {
+            label: 'Facebook',
+            url: 'https://www.facebook.com',
+            icon: <FacebookIcon />,
+        },
+        {
+            label: 'LinkedIn',
+            url: 'https://www.linkedin.com',
+            icon: <LinkedInIcon />,
+        },
+        {
+            label: 'Instagram',
+            url: 'https://www.instagram.com/',
+            icon: <InstagramIcon />,
+        },
+        {
+            label: 'GitHub',
+            url: 'https://github.com',
+            icon: <GitHubIcon />,
+        },
+    ];
+
     return (
-        <Box sx={{ overflow: 'hidden'}}>
-            <Box textAlign="left" paddingY={{ xs: '50px', md: '400px' }} marginLeft={{ xs: '20px', md: '300px' }}>
-                <Typography variant={'h5'} fontWeight={'bold'} fontSize={{ xs: '40px', md: '80px' }}>
-                    <span style={{ color: BLACK }}>Julienne </span>
-                    <span style={{ color: YELLOW }}>Silva</span>
+        <Box
+            sx={{
+                width: '100%',
+                minHeight: '100vh',
+                boxSizing: 'border-box',
+                display: 'flex',
+                alignItems: 'center',
+                padding: {
+                    xs: '100px 20px 50px',
+                    md: '120px 100px',
+                },
+            }}
+        >
+            <Box
+                sx={{
+                    width: '100%',
+                    maxWidth: '1100px',
+                    margin: '0 auto',
+                }}
+            >
+                <Typography
+                    sx={{
+                        color: BLUE,
+                        fontSize: '14px',
+                        fontWeight: 'bold',
+                        letterSpacing: '3px',
+                        textTransform: 'uppercase',
+                        marginBottom: 2,
+                    }}
+                >
+                    Hello, I'm
                 </Typography>
-                <Typography variant={'h5'} fontSize={{ xs: '16px', md: '20px' }} marginTop="10px">
-                    <span style={{ color: BLACK }}>I am a passionate <b>junior software developer</b> from the Philippines</span>
+
+                <Typography
+                    variant="h1"
+                    sx={{
+                        color: BLACK,
+                        fontSize: {
+                            xs: '42px',
+                            sm: '60px',
+                            md: '80px',
+                        },
+                        fontWeight: 'bold',
+                        lineHeight: 1.15,
+                    }}
+                >
+                    Julienne <Box
+                        component="span"
+                        sx={{ color: BLUE }}
+                    >
+                        Silva
+                    </Box>
                 </Typography>
-                <Box display={'flex'} justifyContent={'left'} marginTop="10px" marginLeft={{ xs: '-5px', md: '-5px' }}>
-                    {['https://www.facebook.com', 'https://www.linkedin.com', 'https://www.instagram.com/', 'https://github.com'].map((url, index) => (
+
+                <Box
+                    sx={{
+                        width: '80px',
+                        height: '5px',
+                        backgroundColor: BLUE,
+                        borderRadius: 2,
+                        marginTop: 3,
+                        marginBottom: 3,
+                    }}
+                />
+
+                <Typography
+                    sx={{
+                        color: BLACK,
+                        fontSize: {
+                            xs: '16px',
+                            sm: '18px',
+                            md: '20px',
+                        },
+                        lineHeight: 1.8,
+                        maxWidth: '650px',
+                    }}
+                >
+                    I am a passionate <b>software developer</b> from the
+                    Philippines, building applications and developing
+                    solutions through technology.
+                </Typography>
+
+                <Box
+                    sx={{
+                        display: 'flex',
+                        gap: 2,
+                        marginTop: 4,
+                    }}
+                >
+                    {socialLinks.map(({ label, url, icon }) => (
                         <Box
-                            key={index}
+                            key={label}
+                            component="a"
+                            href={url}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            aria-label={label}
                             sx={{
-                                border: `2px solid ${YELLOW}`,
-                                borderRadius: '50%',
-                                padding: '8px',
-                                margin: '0 5px',
+                                width: '42px',
+                                height: '42px',
                                 display: 'flex',
                                 alignItems: 'center',
                                 justifyContent: 'center',
-                                width: { xs: '40px', md: '30px' },
-                                height: { xs: '40px', md: '30px' },
+                                color: BLUE,
+                                border: `2px solid ${BLUE}`,
+                                borderRadius: '50%',
+                                transition: 'all 0.2s ease',
+                                '&:hover': {
+                                    backgroundColor: BLUE,
+                                    color: '#FFFFFF',
+                                    transform: 'translateY(-4px)',
+                                },
+                                '& svg': {
+                                    fontSize: '22px',
+                                },
                             }}
                         >
-                            <a href={url} target="_blank" rel="noopener noreferrer">
-                                {index === 0 && <FacebookIcon sx={{ color: YELLOW }} />}
-                                {index === 1 && <LinkedInIcon sx={{ color: YELLOW }} />}
-                                {index === 2 && <InstagramIcon sx={{ color: YELLOW }} />}
-                                {index === 3 && <GitHubIcon sx={{ color: YELLOW }} />}
-                            </a>
+                            {icon}
                         </Box>
                     ))}
                 </Box>
