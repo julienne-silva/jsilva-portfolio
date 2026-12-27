@@ -3,7 +3,6 @@ import { Box } from '@mui/material';
 
 import { NavigationComponent } from './components/navigation.component';
 import { HomeComponent } from './components/home.component';
-import { ProfilePhotoComponent } from './components/profile-photo.component';
 import { EducationComponent } from './components/education.component';
 import { SkillsComponent } from './components/skills.component';
 import { ExperienceComponent } from './components/experience.component';
@@ -29,7 +28,6 @@ function App(): JSX.Element {
                 }}
             >
                 <HomeComponent />
-                <ProfilePhotoComponent />
             </Box>
 
             <Box

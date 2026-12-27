@@ -255,7 +255,8 @@ export const SkillsComponent = (): JSX.Element => {
 
                             return !excludedSkills.some(
                                 (skill) =>
-                                    skill.toLowerCase() ===  tech.name.toLowerCase().replace(/[\s_-]/g, '')
+                                    skill.toLowerCase().replace(/[\s_-]/g, '') ===
+                                    tech.name.toLowerCase().replace(/[\s_-]/g, '')
                             );
                         })
                         .map((tech) => (

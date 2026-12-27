@@ -50,35 +50,73 @@ export const ProjectsComponent = (): JSX.Element => {
                     maxWidth: '1100px',
                 }}
             >
-                <Typography
-                    sx={{
-                        color: BLUE,
-                        fontSize: '14px',
-                        fontWeight: 'bold',
-                        letterSpacing: '3px',
-                        textTransform: 'uppercase',
-                        marginBottom: 1,
-                    }}
-                >
-                    What I've Been Working On
-                </Typography>
+                {/* Section Header */}
+                <Box sx={{ marginBottom: 5 }}>
+                    <Typography
+                        sx={{
+                            color: BLUE,
+                            fontSize: '13px',
+                            fontWeight: 'bold',
+                            letterSpacing: '3px',
+                            textTransform: 'uppercase',
+                            marginBottom: 2,
+                        }}
+                    >
+                        Portfolio
+                    </Typography>
 
-                <Typography
-                    variant="h4"
-                    sx={{
-                        color: BLACK,
-                        fontWeight: 'bold',
-                        fontSize: {
-                            xs: '26px',
-                            sm: '32px',
-                            md: '36px',
-                        },
-                        marginBottom: 4,
-                    }}
-                >
-                    Projects
-                </Typography>
+                    <Typography
+                        variant="h2"
+                        sx={{
+                            color: BLACK,
+                            fontWeight: 'bold',
+                            fontSize: {
+                                xs: '36px',
+                                sm: '44px',
+                                md: '52px',
+                            },
+                            lineHeight: 1.2,
+                            marginBottom: 2,
+                        }}
+                    >
+                        My{' '}
+                        <Box
+                            component="span"
+                            sx={{ color: BLUE }}
+                        >
+                            Projects
+                        </Box>
+                    </Typography>
 
+                    <Box
+                        sx={{
+                            width: '70px',
+                            height: '5px',
+                            backgroundColor: BLUE,
+                            borderRadius: 2,
+                            marginBottom: 2,
+                        }}
+                    />
+
+                    <Typography
+                        sx={{
+                            color: BLACK,
+                            fontSize: {
+                                xs: '14px',
+                                sm: '16px',
+                            },
+                            lineHeight: 1.8,
+                            maxWidth: '650px',
+                            opacity: 0.8,
+                        }}
+                    >
+                        A collection of projects, research, and software
+                        solutions showcasing my experience in application
+                        development, engineering, and technology.
+                    </Typography>
+                </Box>
+
+                {/* Project Cards */}
                 <Box
                     sx={{
                         display: 'grid',
@@ -161,6 +199,7 @@ export const ProjectsComponent = (): JSX.Element => {
                                 {project.details}
                             </Typography>
 
+                            {/* Technologies */}
                             <Box
                                 sx={{
                                     display: 'flex',
