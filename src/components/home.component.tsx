@@ -4,9 +4,7 @@ import { Box, Typography } from '@mui/material';
 import { BLUE, BLACK } from '../constants/theme.const';
 import ProfilePhoto from '../assets/home/profile-photo.png';
 
-import FacebookIcon from '@mui/icons-material/Facebook';
 import LinkedInIcon from '@mui/icons-material/LinkedIn';
-import InstagramIcon from '@mui/icons-material/Instagram';
 import GitHubIcon from '@mui/icons-material/GitHub';
 
 export const HomeComponent = (): JSX.Element => {
