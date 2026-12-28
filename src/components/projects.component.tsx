@@ -27,24 +27,43 @@ const projects = [
         ],
     },
     {
-    category: 'Personal Project',
-    title: 'Authify – Authentication System',
-    description:
-        'A full-stack authentication application designed to provide secure user registration, login, and account management. It implements token-based authentication using JWT, password hashing, and HTTP-only cookies to protect user sessions and sensitive account information.',
-    details:
-        'The application features protected routes, user profile management, password updates, input validation, and RESTful API integration. It uses a relational database to manage user accounts and authentication data.',
-    technologies: [
-        'React',
-        'TypeScript',
-        'Material UI',
-        'Node.js',
-        'Express.js',
-        'PostgreSQL',
-        'Prisma ORM',
-        'JWT',
-        'bcrypt',
-    ],
-},
+        category: 'Personal Project',
+        title: 'Authify – Authentication System',
+        description:
+            'A full-stack authentication application designed to provide secure user registration, login, and account management. It implements token-based authentication using JWT, password hashing, and HTTP-only cookies to protect user sessions and sensitive account information.',
+        details:
+            'The application features protected routes, user profile management, password updates, input validation, and RESTful API integration. It uses a relational database to manage user accounts and authentication data.',
+        technologies: [
+            'React',
+            'TypeScript',
+            'Material UI',
+            'Node.js',
+            'Express.js',
+            'PostgreSQL',
+            'Prisma ORM',
+            'JWT',
+            'bcrypt',
+        ],
+    },
+    {
+        category: 'Personal Project',
+        title: 'DevTrack – Project Management System',
+        description:
+            'A full-stack project and task management application designed to help users organize projects, manage tasks, and monitor development progress through a centralized dashboard.',
+        details:
+            'The application supports project creation and management, task tracking, Kanban-style task organization, priority levels, due dates, and task filtering. It features a RESTful backend API with database integration and request validation.',
+        technologies: [
+            'React',
+            'TypeScript',
+            'Material UI',
+            'Node.js',
+            'Express.js',
+            'PostgreSQL',
+            'Prisma ORM',
+            'Zod',
+            'REST API',
+        ],
+    },
 ];
 
 export const ProjectsComponent = (): JSX.Element => {
