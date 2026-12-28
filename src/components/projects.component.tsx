@@ -26,6 +26,25 @@ const projects = [
             'Mobile Application Development',
         ],
     },
+    {
+    category: 'Personal Project',
+    title: 'Authify – Authentication System',
+    description:
+        'A full-stack authentication application designed to provide secure user registration, login, and account management. It implements token-based authentication using JWT, password hashing, and HTTP-only cookies to protect user sessions and sensitive account information.',
+    details:
+        'The application features protected routes, user profile management, password updates, input validation, and RESTful API integration. It uses a relational database to manage user accounts and authentication data.',
+    technologies: [
+        'React',
+        'TypeScript',
+        'Material UI',
+        'Node.js',
+        'Express.js',
+        'PostgreSQL',
+        'Prisma ORM',
+        'JWT',
+        'bcrypt',
+    ],
+},
 ];
 
 export const ProjectsComponent = (): JSX.Element => {

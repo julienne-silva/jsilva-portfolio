@@ -16,7 +16,7 @@ export const HomeComponent = (): JSX.Element => {
         },
         {
             label: 'GitHub',
-            url: 'https://github.com/julienne-silva?tab=projects',
+            url: 'https://github.com/julienne-silva',
             icon: <GitHubIcon />,
         },
     ];
