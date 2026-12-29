@@ -1,4 +1,3 @@
-
 import { Box, Typography } from '@mui/material';
 
 import { BLUE, BLACK } from '../constants/theme.const';
@@ -11,7 +10,12 @@ const projects = [
             'A software application that provides a virtual environment for modeling and simulating network behavior. It enables users to configure network components, adjust communication parameters, and evaluate how different configurations influence system performance.',
         details:
             'The tool simplifies network evaluation by providing a controlled environment for testing different scenarios, analyzing results, and understanding system behavior without requiring physical hardware.',
-        technologies: ['React', 'TypeScript', 'Python', 'System Simulation'],
+        technologies: [
+            'React',
+            'TypeScript',
+            'Python',
+            'System Simulation',
+        ],
     },
     {
         category: 'Published Research | 2023',
@@ -62,6 +66,26 @@ const projects = [
             'Prisma ORM',
             'Zod',
             'REST API',
+        ],
+    },
+    {
+        category: 'Personal Project | 2026',
+        title: 'APIForge – REST API Development',
+        description:
+            'A backend-focused application designed to demonstrate the development of structured, maintainable, and scalable RESTful web services using modern backend technologies.',
+        details:
+            'The project features product and category management endpoints, request validation, PostgreSQL database integration, centralized error handling, API documentation, and automated testing. It uses Prisma ORM for database operations and Zod for request validation.',
+        technologies: [
+            'Node.js',
+            'TypeScript',
+            'Express.js',
+            'PostgreSQL',
+            'Prisma ORM',
+            'Zod',
+            'REST API',
+            'Swagger / OpenAPI',
+            'Vitest',
+            'Supertest',
         ],
     },
 ];
@@ -169,6 +193,10 @@ export const ProjectsComponent = (): JSX.Element => {
                         <Box
                             key={project.title}
                             sx={{
+                                gridColumn:
+                                    project.category === 'Ongoing Project'
+                                        ? '1 / -1'
+                                        : 'auto',
                                 border: '1px solid #E0E0E0',
                                 borderRadius: 3,
                                 padding: {
