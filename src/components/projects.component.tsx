@@ -69,7 +69,7 @@ const projects = [
         ],
     },
     {
-        category: 'Personal Project | 2026',
+        category: 'Personal Project',
         title: 'APIForge – REST API Development',
         description:
             'A backend-focused application designed to demonstrate the development of structured, maintainable, and scalable RESTful web services using modern backend technologies.',
