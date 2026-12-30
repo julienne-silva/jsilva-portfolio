@@ -5,10 +5,11 @@ import { BLUE, BLACK } from '../constants/theme.const';
 
 const navigationItems = [
     { label: 'Home', id: 'home' },
-    { label: 'Education', id: 'education' },
-    { label: 'Skills', id: 'skills' },
     { label: 'Experience', id: 'experience' },
     { label: 'Projects', id: 'projects' },
+    { label: 'Skills', id: 'skills' },
+    { label: 'Education', id: 'education' },
+    { label: 'Achievements', id: 'achievements' },
 ];
 
 export const NavigationComponent = (): JSX.Element => {
